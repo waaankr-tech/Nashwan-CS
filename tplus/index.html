@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>T Plus البصرة | منصة التنقل والتوصيل الذكية في البصرة</title>
+    <title>T Plus البصرة | منصة التنقل والتوصيل والخدمات المتكاملة</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -45,13 +45,13 @@
         }
 
         .glass-nav {
-            background: rgba(255, 255, 255, 0.88);
+            background: rgba(255, 255, 255, 0.9);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
             border-bottom: 1px solid rgba(22, 163, 74, 0.14);
         }
 
-        .soft-card {
+        .surface-card {
             background: #FFFFFF;
             border: 1px solid #E2E8F0;
             border-radius: 1.75rem;
@@ -59,10 +59,10 @@
             transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
         }
 
-        .soft-card:hover {
-            transform: translateY(-6px);
+        .surface-card:hover {
+            transform: translateY(-5px);
             box-shadow: 0 20px 40px -12px rgba(22, 163, 74, 0.12);
-            border-color: rgba(22, 163, 74, 0.3);
+            border-color: rgba(22, 163, 74, 0.32);
         }
 
         .no-scrollbar::-webkit-scrollbar {
@@ -76,12 +76,12 @@
 </head>
 <body class="antialiased bg-brand-lightBg text-brand-text">
 
-    <!-- Header مع الشعار الجديد -->
+    <!-- Header -->
     <header class="fixed top-0 left-0 right-0 z-50 glass-nav">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
 
             <a href="#" class="flex items-center gap-3 group">
-                <img src="assets/tplus-logo.jpg" alt="شعار T Plus" class="w-11 h-11 rounded-2xl object-cover shadow-md ring-2 ring-emerald-500/20 group-hover:scale-105 transition-transform">
+                <img src="assets/tplus-logo.jpg" alt="شعار T Plus" class="w-11 h-11 rounded-2xl object-cover shadow-sm ring-2 ring-emerald-500/20 group-hover:scale-105 transition-transform">
                 <div class="flex flex-col">
                     <span class="text-xl sm:text-2xl font-black text-slate-900 tracking-tight leading-none">T Plus</span>
                     <span class="text-[10px] font-bold text-brand-green mt-1">البصرة • تنقل وتوصيل</span>
@@ -89,86 +89,113 @@
             </a>
 
             <nav class="hidden lg:flex items-center gap-1 bg-slate-100/90 p-1.5 rounded-full border border-slate-200/80">
-                <a href="#quick-estimate" class="px-4 py-2 rounded-full text-xs font-bold text-slate-600 hover:text-brand-green hover:bg-white transition-all">تقدير المشوار</a>
+                <a href="#dispatch-center" class="px-4 py-2 rounded-full text-xs font-bold text-slate-600 hover:text-brand-green hover:bg-white transition-all">مركز الطلب</a>
                 <a href="#services" class="px-4 py-2 rounded-full text-xs font-bold text-slate-600 hover:text-brand-green hover:bg-white transition-all">الخدمات</a>
                 <a href="#buy-for-me" class="px-4 py-2 rounded-full text-xs font-bold text-slate-600 hover:text-brand-green hover:bg-white transition-all">اشتري لي</a>
+                <a href="#basra-coverage" class="px-4 py-2 rounded-full text-xs font-bold text-slate-600 hover:text-brand-green hover:bg-white transition-all">تغطية البصرة</a>
                 <a href="#gallery" class="px-4 py-2 rounded-full text-xs font-bold text-slate-600 hover:text-brand-green hover:bg-white transition-all">حكاية البصرة</a>
                 <a href="#captain" class="px-4 py-2 rounded-full text-xs font-bold text-slate-600 hover:text-brand-green hover:bg-white transition-all">انضم ككابتن</a>
-                <a href="#support" class="px-4 py-2 rounded-full text-xs font-bold text-slate-600 hover:text-brand-green hover:bg-white transition-all">الدعم</a>
             </nav>
 
             <a href="https://wa.me/9647734449499" target="_blank" class="bg-brand-green hover:bg-brand-greenDark text-white font-bold px-4 sm:px-5 py-2.5 rounded-2xl shadow-lg shadow-brand-green/20 flex items-center gap-2 transition-all">
                 <i class="fa-brands fa-whatsapp text-base"></i>
-                <span class="text-xs sm:text-sm">طلب سريع</span>
+                <span class="text-xs sm:text-sm">تواصل مباشر</span>
             </a>
 
         </div>
     </header>
 
-    <!-- Hero Section نظيف وراقي -->
-    <section class="pt-28 pb-16 sm:pt-36 sm:pb-24 bg-gradient-to-b from-emerald-50/70 via-slate-50 to-white">
+    <!-- Hero Section نظيف ومركّز -->
+    <section class="pt-28 pb-16 sm:pt-36 sm:pb-24 bg-gradient-to-b from-emerald-50/75 via-slate-50 to-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
 
                 <div class="lg:col-span-7 space-y-6 text-center lg:text-right">
                     <div class="inline-flex items-center gap-2.5 bg-white px-4 py-2 rounded-full border border-emerald-200/80 shadow-sm">
                         <span class="w-2.5 h-2.5 rounded-full bg-brand-green animate-pulse"></span>
-                        <span class="text-xs font-extrabold text-brand-greenDark">منصة T Plus المحلية في البصرة</span>
+                        <span class="text-xs font-extrabold text-brand-greenDark">منصة T Plus المتكاملة في البصرة</span>
                     </div>
 
                     <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black text-slate-900 leading-tight">
-                        مشوارك وتوصيلك بالبصرة <br>
-                        <span class="text-brand-green">أسرع، أوضح، وأقرب إلك</span>
+                        تنقل أذكى وتوصيل أسرع <br>
+                        <span class="text-brand-green">في قلب البصرة</span>
                     </h1>
 
                     <p class="text-slate-600 text-sm sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
-                        تكسي، تكتك، دراجة، توصيل منتجات، وخدمة اشتري لي لتفاصيل يومك في العشار، الجزائر، الحيانية، المعقل، وجميع مناطق البصرة.
+                        منظومة واحدة تجمع تكسي T Plus، التكتك، كابتن الدراجة، توصيل المنتجات، وخدمة اشتري لي لتلبية مشاويرك وطلباتك اليومية بكفاءة ووضوح.
                     </p>
 
                     <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-2">
-                        <a href="#quick-estimate" class="w-full sm:w-auto bg-brand-green hover:bg-brand-greenDark text-white font-bold px-7 py-4 rounded-2xl shadow-lg shadow-brand-green/25 transition-all flex items-center justify-center gap-2.5 text-sm">
-                            <i class="fa-solid fa-route"></i>
-                            <span>احسب مشوارك أو طلبك</span>
+                        <a href="#dispatch-center" class="w-full sm:w-auto bg-brand-green hover:bg-brand-greenDark text-white font-bold px-7 py-4 rounded-2xl shadow-lg shadow-brand-green/25 transition-all flex items-center justify-center gap-2.5 text-sm">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>ابدأ طلبك الآن</span>
                         </a>
-                        <a href="#services" class="w-full sm:w-auto bg-white hover:bg-slate-50 text-slate-800 font-bold px-7 py-4 rounded-2xl border border-slate-200 transition-all flex items-center justify-center gap-2 text-sm">
-                            <span>استعرض الخدمات</span>
-                            <i class="fa-solid fa-arrow-down text-xs text-brand-green"></i>
+                        <a href="#captain" class="w-full sm:w-auto bg-slate-900 hover:bg-black text-white font-bold px-7 py-4 rounded-2xl transition-all flex items-center justify-center gap-2 text-sm">
+                            <i class="fa-solid fa-id-card text-emerald-400"></i>
+                            <span>سجّل ككابتن</span>
                         </a>
                     </div>
 
-                    <!-- المتاجر -->
-                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-2">
-                        <a href="#support" class="bg-slate-900 hover:bg-black text-white px-4 py-2.5 rounded-2xl flex items-center gap-2.5 transition-all shadow-sm">
-                            <i class="fa-brands fa-apple text-xl"></i>
-                            <div class="text-right">
-                                <span class="text-[9px] block text-slate-400">حمّل من</span>
-                                <span class="text-xs font-bold block leading-none">App Store</span>
-                            </div>
-                        </a>
-                        <a href="#support" class="bg-slate-900 hover:bg-black text-white px-4 py-2.5 rounded-2xl flex items-center gap-2.5 transition-all shadow-sm">
-                            <i class="fa-brands fa-google-play text-lg text-emerald-400"></i>
-                            <div class="text-right">
-                                <span class="text-[9px] block text-slate-400">احصل عليه من</span>
-                                <span class="text-xs font-bold block leading-none">Google Play</span>
-                            </div>
-                        </a>
+                    <div class="grid grid-cols-3 gap-3 pt-4 max-w-xl mx-auto lg:mx-0">
+                        <div class="bg-white rounded-2xl p-3.5 border border-slate-200/80 text-center lg:text-right">
+                            <span class="text-base sm:text-xl font-black text-slate-900 block">5 خدمات</span>
+                            <span class="text-[11px] text-slate-500 font-medium">تنقل، توصيل، وشراء</span>
+                        </div>
+                        <div class="bg-white rounded-2xl p-3.5 border border-slate-200/80 text-center lg:text-right">
+                            <span class="text-base sm:text-xl font-black text-brand-green block">24/7</span>
+                            <span class="text-[11px] text-slate-500 font-medium">متابعة ودعم مستمر</span>
+                        </div>
+                        <div class="bg-white rounded-2xl p-3.5 border border-slate-200/80 text-center lg:text-right">
+                            <span class="text-base sm:text-xl font-black text-slate-900 block">البصرة</span>
+                            <span class="text-[11px] text-slate-500 font-medium">تغطية لمناطق المدينة</span>
+                        </div>
                     </div>
                 </div>
 
-                <!-- بطاقة بصرية تدمج الشعار الجديد مع صورة البصرة -->
                 <div class="lg:col-span-5">
-                    <div class="relative rounded-3xl overflow-hidden bg-white p-3 border border-slate-200/80 shadow-2xl shadow-slate-200/60">
-                        <div class="relative rounded-2xl overflow-hidden aspect-[4/5] bg-slate-900">
-                            <img src="assets/journey-board.webp" alt="T Plus البصرة" class="w-full h-full object-cover">
-                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent"></div>
-                            <div class="absolute top-4 right-4 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-2xl flex items-center gap-2 shadow-md">
-                                <img src="assets/tplus-logo.jpg" alt="T Plus" class="w-6 h-6 rounded-lg object-cover">
-                                <span class="text-xs font-black text-slate-900">T Plus</span>
+                    <div class="surface-card p-6 sm:p-8 bg-white">
+                        <div class="flex items-center justify-between pb-5 border-b border-slate-100">
+                            <div class="flex items-center gap-3">
+                                <img src="assets/tplus-logo.jpg" alt="T Plus" class="w-12 h-12 rounded-2xl object-cover shadow-sm">
+                                <div>
+                                    <h2 class="text-base font-black text-slate-900">تطبيق T Plus</h2>
+                                    <p class="text-xs text-slate-500">تجربة تنقل وتسوق محلية</p>
+                                </div>
                             </div>
-                            <div class="absolute bottom-5 right-5 left-5 text-white space-y-1">
-                                <span class="text-[11px] font-bold text-emerald-400">تغطية شاملة في البصرة</span>
-                                <h3 class="text-xl font-black">مشوارك أو غرضك يوصلك بأمان</h3>
+                            <span class="text-[11px] font-extrabold text-brand-green bg-emerald-50 px-3 py-1 rounded-full">نشط</span>
+                        </div>
+
+                        <div class="space-y-3.5 py-6">
+                            <div class="flex items-center gap-3 p-3 rounded-2xl bg-slate-50 border border-slate-100">
+                                <div class="w-10 h-10 rounded-xl bg-emerald-100 text-brand-green flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-car"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-xs font-extrabold text-slate-900">مشاوير التكسي والتكتك والدراجة</h3>
+                                    <p class="text-[11px] text-slate-500">خيارات تناسب المشاوير السريعة واليومية</p>
+                                </div>
                             </div>
+
+                            <div class="flex items-center gap-3 p-3 rounded-2xl bg-slate-50 border border-slate-100">
+                                <div class="w-10 h-10 rounded-xl bg-teal-100 text-teal-700 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-basket-shopping"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-xs font-extrabold text-slate-900">خدمة اشتري لي وتوصيل المنتجات</h3>
+                                    <p class="text-[11px] text-slate-500">تسوق بالنيابة وإيصال للباب بكل سهولة</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-3 pt-2">
+                            <a href="#support" class="bg-slate-900 hover:bg-black text-white px-4 py-3 rounded-2xl flex items-center justify-center gap-2 transition-all">
+                                <i class="fa-brands fa-apple text-lg"></i>
+                                <span class="text-xs font-bold">App Store</span>
+                            </a>
+                            <a href="#support" class="bg-slate-900 hover:bg-black text-white px-4 py-3 rounded-2xl flex items-center justify-center gap-2 transition-all">
+                                <i class="fa-brands fa-google-play text-base text-emerald-400"></i>
+                                <span class="text-xs font-bold">Google Play</span>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -177,23 +204,23 @@
         </div>
     </section>
 
-    <!-- أداة تفاعلية جديدة: حاسبة تقدير سريعة للمشوار أو التوصيل في البصرة -->
-    <section id="quick-estimate" class="py-16 sm:py-20 bg-white border-y border-slate-200/70">
+    <!-- مركز الطلب الذكي متعدد الخدمات -->
+    <section id="dispatch-center" class="py-16 sm:py-20 bg-white border-y border-slate-200/70">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="soft-card p-6 sm:p-10 bg-gradient-to-br from-white to-emerald-50/40">
-                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-slate-200/70">
+            <div class="surface-card p-6 sm:p-10 bg-gradient-to-br from-white to-emerald-50/35">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-slate-200/70">
                     <div>
-                        <span class="text-xs font-extrabold text-brand-green bg-emerald-100/80 px-3 py-1 rounded-full">ميزة تفاعلية فورية</span>
-                        <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mt-2">تقدير سريع للمشوار أو التوصيل</h2>
-                        <p class="text-xs sm:text-sm text-slate-500 mt-1">اختر الخدمة ومنطقة الانطلاق والوصول لبعث طلب منظم مباشرة عبر واتساب.</p>
+                        <span class="text-xs font-extrabold text-brand-green bg-emerald-100/80 px-3 py-1 rounded-full">طلب منظم وفوري</span>
+                        <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mt-2">مركز طلب T Plus في البصرة</h2>
+                        <p class="text-xs sm:text-sm text-slate-500 mt-1">حدد الخدمة والمنطقة واكتب التفاصيل أو قائمة "اشتري لي" ليتم إرسالها مباشرة للواتساب.</p>
                     </div>
                     <img src="assets/tplus-logo.jpg" alt="T Plus" class="w-12 h-12 rounded-2xl object-cover border border-emerald-200 hidden sm:block">
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-6">
                     <div>
-                        <label class="block text-xs font-bold text-slate-700 mb-2">نوع الخدمة</label>
-                        <select id="estService" onchange="updateEstimate()" class="w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm font-bold text-slate-800 focus:outline-none focus:border-brand-green">
+                        <label class="block text-xs font-bold text-slate-700 mb-2">الخدمة المطلوبة</label>
+                        <select id="dispService" onchange="buildDispatchLink()" class="w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm font-bold text-slate-800 focus:outline-none focus:border-brand-green">
                             <option value="تكسي T Plus">تكسي T Plus</option>
                             <option value="تكتك T Plus">تكتك T Plus</option>
                             <option value="كابتن دراجة">كابتن دراجة</option>
@@ -203,8 +230,8 @@
                     </div>
 
                     <div>
-                        <label class="block text-xs font-bold text-slate-700 mb-2">من منطقة</label>
-                        <select id="estFrom" onchange="updateEstimate()" class="w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm font-bold text-slate-800 focus:outline-none focus:border-brand-green">
+                        <label class="block text-xs font-bold text-slate-700 mb-2">منطقة الانطلاق / الاستلام</label>
+                        <select id="dispFrom" onchange="buildDispatchLink()" class="w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm font-bold text-slate-800 focus:outline-none focus:border-brand-green">
                             <option value="العشار">العشار</option>
                             <option value="الجزائر">الجزائر</option>
                             <option value="الحيانية">الحيانية</option>
@@ -215,8 +242,8 @@
                     </div>
 
                     <div>
-                        <label class="block text-xs font-bold text-slate-700 mb-2">إلى منطقة</label>
-                        <select id="estTo" onchange="updateEstimate()" class="w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm font-bold text-slate-800 focus:outline-none focus:border-brand-green">
+                        <label class="block text-xs font-bold text-slate-700 mb-2">الوجهة / منطقة التسليم</label>
+                        <select id="dispTo" onchange="buildDispatchLink()" class="w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm font-bold text-slate-800 focus:outline-none focus:border-brand-green">
                             <option value="الجزائر">الجزائر</option>
                             <option value="العشار">العشار</option>
                             <option value="الحيانية">الحيانية</option>
@@ -227,22 +254,20 @@
                     </div>
                 </div>
 
+                <div class="mt-4">
+                    <label class="block text-xs font-bold text-slate-700 mb-2">تفاصيل إضافية أو قائمة المشتريات (اختياري)</label>
+                    <input id="dispNotes" type="text" oninput="buildDispatchLink()" placeholder="مثال: علاج من الصيدلية، مسواق بيت، أو تفاصيل المشوار..." class="w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-xs sm:text-sm text-slate-800 focus:outline-none focus:border-brand-green">
+                </div>
+
                 <div class="mt-6 bg-white rounded-2xl p-5 border border-slate-200/80 flex flex-col sm:flex-row items-center justify-between gap-4">
-                    <div class="flex flex-wrap items-center gap-6 text-center sm:text-right">
-                        <div>
-                            <span class="text-[11px] text-slate-400 font-bold block">زمن الوصول التقريبي</span>
-                            <span id="estEta" class="text-base font-black text-slate-900">5 - 10 دقائق</span>
-                        </div>
-                        <div class="h-8 w-px bg-slate-200 hidden sm:block"></div>
-                        <div>
-                            <span class="text-[11px] text-slate-400 font-bold block">المسار المحدد</span>
-                            <span id="estRoute" class="text-sm font-extrabold text-brand-green">العشار ← الجزائر</span>
-                        </div>
+                    <div class="text-center sm:text-right">
+                        <span class="text-[11px] text-slate-400 font-bold block">ملخص الطلب الجاهز</span>
+                        <span id="dispSummary" class="text-sm font-black text-slate-900">تكسي T Plus • من العشار إلى الجزائر</span>
                     </div>
 
-                    <a id="estWhatsappBtn" href="https://wa.me/9647734449499?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20T%20Plus%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%AA%D9%83%D8%B3%D9%8A%20T%20Plus%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B9%D8%B4%D8%A7%D8%B1%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1." target="_blank" class="w-full sm:w-auto bg-brand-green hover:bg-brand-greenDark text-white font-bold px-6 py-3.5 rounded-2xl text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg shadow-brand-green/20 transition-all">
+                    <a id="dispWhatsappBtn" href="https://wa.me/9647734449499?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20T%20Plus%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%AA%D9%83%D8%B3%D9%8A%20T%20Plus%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B9%D8%B4%D8%A7%D8%B1%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1." target="_blank" class="w-full sm:w-auto bg-brand-green hover:bg-brand-greenDark text-white font-bold px-6 py-3.5 rounded-2xl text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg shadow-brand-green/20 transition-all">
                         <i class="fa-brands fa-whatsapp text-lg"></i>
-                        <span>إرسال الطلب للواتساب</span>
+                        <span>إرسال الطلب عبر واتساب</span>
                     </a>
                 </div>
             </div>
@@ -250,25 +275,20 @@
     </section>
 
     <script>
-        function updateEstimate() {
-            const service = document.getElementById('estService').value;
-            const from = document.getElementById('estFrom').value;
-            const to = document.getElementById('estTo').value;
+        function buildDispatchLink() {
+            const service = document.getElementById('dispService').value;
+            const from = document.getElementById('dispFrom').value;
+            const to = document.getElementById('dispTo').value;
+            const notes = document.getElementById('dispNotes').value.trim();
 
-            const etaEl = document.getElementById('estEta');
-            const routeEl = document.getElementById('estRoute');
-            const btnEl = document.getElementById('estWhatsappBtn');
+            document.getElementById('dispSummary').textContent = `${service} • من ${from} إلى ${to}`;
 
-            if (from === to) {
-                etaEl.textContent = '3 - 7 دقائق (داخل المنطقة)';
-            } else {
-                etaEl.textContent = '8 - 18 دقيقة';
+            let msg = `مرحباً T Plus، أريد خدمة ${service} من ${from} إلى ${to}.`;
+            if (notes) {
+                msg += ` التفاصيل: ${notes}`;
             }
 
-            routeEl.textContent = `${from} ← ${to}`;
-
-            const msg = `مرحباً T Plus، أريد خدمة ${service} من ${from} إلى ${to}.`;
-            btnEl.href = `https://wa.me/9647734449499?text=${encodeURIComponent(msg)}`;
+            document.getElementById('dispWhatsappBtn').href = `https://wa.me/9647734449499?text=${encodeURIComponent(msg)}`;
         }
     </script>
 
@@ -277,14 +297,14 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
             <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
-                <span class="text-brand-green font-bold text-xs sm:text-sm bg-emerald-100/70 px-3.5 py-1 rounded-full">خدماتنا في البصرة</span>
-                <h2 class="text-2xl sm:text-4xl font-black text-slate-900">كل خدمات T Plus بمكان واحد</h2>
-                <p class="text-slate-500 text-xs sm:text-base">اختر الخدمة المناسبة لمشوارك أو طلبك اليومي بكل بساطة.</p>
+                <span class="text-brand-green font-bold text-xs sm:text-sm bg-emerald-100/70 px-3.5 py-1 rounded-full">خدمات T Plus</span>
+                <h2 class="text-2xl sm:text-4xl font-black text-slate-900">خيارات متكاملة للتنقل والتوصيل</h2>
+                <p class="text-slate-500 text-xs sm:text-base">كل خدمة مصممة لتناسب طبيعة المشوار أو الطلب في البصرة.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
 
-                <a href="https://wa.me/9647734449499?text=اريد%20طلب%20تكسي%20T%20Plus" target="_blank" class="soft-card overflow-hidden flex flex-col justify-between group">
+                <a href="https://wa.me/9647734449499?text=اريد%20طلب%20تكسي%20T%20Plus" target="_blank" class="surface-card overflow-hidden flex flex-col justify-between group">
                     <div class="bg-gradient-to-b from-emerald-600/15 via-emerald-600/5 to-transparent p-6 pb-4 flex justify-between items-start">
                         <div>
                             <span class="text-[10px] font-extrabold text-brand-greenDark bg-emerald-100 px-2.5 py-1 rounded-md">تنقل مريح</span>
@@ -295,15 +315,15 @@
                         </div>
                     </div>
                     <div class="px-6 py-4 flex-1">
-                        <p class="text-xs text-slate-500 leading-relaxed">رحلات مريحة وآمنة داخل مناطق البصرة مع كباتن متعاونين.</p>
+                        <p class="text-xs text-slate-500 leading-relaxed">رحلات يومية مريحة وآمنة بين مناطق البصرة.</p>
                     </div>
                     <div class="px-6 py-4 bg-slate-50 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-brand-green group-hover:bg-brand-green group-hover:text-white transition-all">
-                        <span>اطلب الآن</span>
+                        <span>اطلب تكسي</span>
                         <i class="fa-solid fa-arrow-left"></i>
                     </div>
                 </a>
 
-                <a href="https://wa.me/9647734449499?text=اريد%20طلب%20تكتك%20T%20Plus" target="_blank" class="soft-card overflow-hidden flex flex-col justify-between group">
+                <a href="https://wa.me/9647734449499?text=اريد%20طلب%20تكتك%20T%20Plus" target="_blank" class="surface-card overflow-hidden flex flex-col justify-between group">
                     <div class="bg-gradient-to-b from-amber-500/15 via-amber-500/5 to-transparent p-6 pb-4 flex justify-between items-start">
                         <div>
                             <span class="text-[10px] font-extrabold text-amber-700 bg-amber-100 px-2.5 py-1 rounded-md">سريع واقتصادي</span>
@@ -314,15 +334,15 @@
                         </div>
                     </div>
                     <div class="px-6 py-4 flex-1">
-                        <p class="text-xs text-slate-500 leading-relaxed">مناسب للمشاوير القريبة والأسواق والأحياء السكنية بسرعة.</p>
+                        <p class="text-xs text-slate-500 leading-relaxed">حركة مرنة وسريعة داخل الأحياء والأسواق المحلية.</p>
                     </div>
                     <div class="px-6 py-4 bg-slate-50 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-amber-600 group-hover:bg-amber-500 group-hover:text-white transition-all">
-                        <span>اطلب الآن</span>
+                        <span>اطلب تكتك</span>
                         <i class="fa-solid fa-arrow-left"></i>
                     </div>
                 </a>
 
-                <a href="https://wa.me/9647734449499?text=اريد%20خدمة%20اشتري%20لي" target="_blank" class="soft-card overflow-hidden flex flex-col justify-between group">
+                <a href="https://wa.me/9647734449499?text=اريد%20خدمة%20اشتري%20لي" target="_blank" class="surface-card overflow-hidden flex flex-col justify-between group">
                     <div class="bg-gradient-to-b from-teal-600/15 via-teal-600/5 to-transparent p-6 pb-4 flex justify-between items-start">
                         <div>
                             <span class="text-[10px] font-extrabold text-teal-700 bg-teal-100 px-2.5 py-1 rounded-md">تسوق بالنيابة</span>
@@ -333,15 +353,15 @@
                         </div>
                     </div>
                     <div class="px-6 py-4 flex-1">
-                        <p class="text-xs text-slate-500 leading-relaxed">نشتري لك مسواق البيت أو الأدوية أو أي غرض وتوصله لبابك.</p>
+                        <p class="text-xs text-slate-500 leading-relaxed">شراء المسواق والأدوية والاحتياجات وإيصالها لبابك.</p>
                     </div>
                     <div class="px-6 py-4 bg-slate-50 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-teal-600 group-hover:bg-teal-600 group-hover:text-white transition-all">
-                        <span>اطلب الآن</span>
+                        <span>اطلب بالنيابة</span>
                         <i class="fa-solid fa-arrow-left"></i>
                     </div>
                 </a>
 
-                <a href="https://wa.me/9647734449499?text=اريد%20توصيل%20منتجات" target="_blank" class="soft-card overflow-hidden flex flex-col justify-between group">
+                <a href="https://wa.me/9647734449499?text=اريد%20توصيل%20منتجات" target="_blank" class="surface-card overflow-hidden flex flex-col justify-between group">
                     <div class="bg-gradient-to-b from-sky-600/15 via-sky-600/5 to-transparent p-6 pb-4 flex justify-between items-start">
                         <div>
                             <span class="text-[10px] font-extrabold text-sky-700 bg-sky-100 px-2.5 py-1 rounded-md">لأصحاب المتاجر</span>
@@ -352,15 +372,15 @@
                         </div>
                     </div>
                     <div class="px-6 py-4 flex-1">
-                        <p class="text-xs text-slate-500 leading-relaxed">توصيل طلبات زبائنك وطردك التجاري في البصرة بدقة وموثوقية.</p>
+                        <p class="text-xs text-slate-500 leading-relaxed">توصيل طلبات المتاجر والطرود للزبائن في البصرة.</p>
                     </div>
                     <div class="px-6 py-4 bg-slate-50 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-sky-600 group-hover:bg-sky-600 group-hover:text-white transition-all">
-                        <span>اطلب الآن</span>
+                        <span>رتّب توصيل</span>
                         <i class="fa-solid fa-arrow-left"></i>
                     </div>
                 </a>
 
-                <a href="https://wa.me/9647734449499?text=اريد%20طلب%20دراجة" target="_blank" class="soft-card overflow-hidden flex flex-col justify-between group">
+                <a href="https://wa.me/9647734449499?text=اريد%20طلب%20دراجة" target="_blank" class="surface-card overflow-hidden flex flex-col justify-between group">
                     <div class="bg-gradient-to-b from-lime-600/15 via-lime-600/5 to-transparent p-6 pb-4 flex justify-between items-start">
                         <div>
                             <span class="text-[10px] font-extrabold text-lime-700 bg-lime-100 px-2.5 py-1 rounded-md">سرعة عالية</span>
@@ -371,10 +391,10 @@
                         </div>
                     </div>
                     <div class="px-6 py-4 flex-1">
-                        <p class="text-xs text-slate-500 leading-relaxed">توصيل سريع للطلبات الخفيفة والمستندات العاجلة.</p>
+                        <p class="text-xs text-slate-500 leading-relaxed">إيصال سريع للطلبات الخفيفة والمستندات العاجلة.</p>
                     </div>
                     <div class="px-6 py-4 bg-slate-50 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-lime-700 group-hover:bg-lime-600 group-hover:text-white transition-all">
-                        <span>اطلب الآن</span>
+                        <span>اطلب دراجة</span>
                         <i class="fa-solid fa-arrow-left"></i>
                     </div>
                 </a>
@@ -393,14 +413,14 @@
                     <span>خدمة اشتري لي</span>
                 </span>
                 <h2 class="text-2xl sm:text-4xl font-black text-slate-900">
-                    ما عندك وقت؟ <span class="text-brand-green">نشتري ونجيبلك لحد بابك</span>
+                    نشتري لك احتياجاتك <span class="text-brand-green">ونوصّلها لباب بيتك</span>
                 </h2>
                 <p class="text-slate-600 text-xs sm:text-base leading-relaxed">
-                    أدوية صيدلية، مسواق بيت، أو أي غرض تحتاج تشتريه من السوق بالبصرة.
+                    أدوية صيدلية، مسواق بيت، أو مشتريات من المحلات في البصرة بدون عناء الزحام.
                 </p>
             </div>
 
-            <div class="soft-card p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="surface-card p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                 <div class="lg:col-span-6 relative rounded-3xl overflow-hidden aspect-[4/5] bg-slate-900">
                     <div class="hero-slide absolute inset-0 transition-opacity duration-1000 opacity-100">
                         <img src="assets/pharmacy.webp" alt="صيدلية وأدوية" class="w-full h-full object-cover">
@@ -431,15 +451,15 @@
                 <div class="lg:col-span-6 space-y-5 text-right">
                     <div class="inline-flex items-center gap-2 bg-emerald-50 text-brand-green px-3.5 py-1.5 rounded-xl text-xs font-bold">
                         <i class="fa-solid fa-bolt"></i>
-                        <span>خدمة فورية متوفرة 24/7</span>
+                        <span>تنفيذ سريع ومباشر</span>
                     </div>
 
                     <h3 class="text-2xl sm:text-3xl font-black text-slate-900 leading-snug">
-                        اكتب قائمتك أو ابعث صوتك ونجيبلك المطلوب
+                        أرسل قائمتك أو ملاحظتك الصوتية ونتكفل بالشراء والتوصيل
                     </h3>
 
                     <p class="text-slate-500 text-xs sm:text-sm leading-relaxed">
-                        سواءً قائمة مسواق أو علاج من الصيدلية أو أغراض متفرقة، فريق T Plus يستلم طلبك وينفذه بأسرع وقت ممكن في البصرة.
+                        حدد ما تحتاجه من الصيدلية أو السوق أو المحلات القريبة، وسيقوم كابتن T Plus بتجهيز طلبك وإيصاله إليك في البصرة.
                     </p>
 
                     <div class="flex flex-col sm:flex-row gap-3 pt-2">
@@ -479,6 +499,50 @@
             setInterval(changeSlide, 3500);
         }
     </script>
+
+    <!-- تغطية أحياء البصرة -->
+    <section id="basra-coverage" class="py-16 sm:py-20 bg-brand-lightBg border-t border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+                <span class="text-brand-green font-bold text-xs sm:text-sm bg-emerald-100/70 px-3.5 py-1 rounded-full">انتشار محلي</span>
+                <h2 class="text-2xl sm:text-4xl font-black text-slate-900">تغطية مناطق البصرة</h2>
+                <p class="text-slate-500 text-xs sm:text-base">نخدم مختلف أحياء ومراكز البصرة بخدمات التنقل والتوصيل والشراء.</p>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+                <div class="surface-card p-5 text-center space-y-1.5">
+                    <i class="fa-solid fa-location-dot text-brand-green text-lg"></i>
+                    <h3 class="text-sm font-black text-slate-900">العشار</h3>
+                    <p class="text-[11px] text-slate-500">أسواق وتنقل وتوصيل</p>
+                </div>
+                <div class="surface-card p-5 text-center space-y-1.5">
+                    <i class="fa-solid fa-location-dot text-brand-green text-lg"></i>
+                    <h3 class="text-sm font-black text-slate-900">الجزائر</h3>
+                    <p class="text-[11px] text-slate-500">حركة يومية وطلبات</p>
+                </div>
+                <div class="surface-card p-5 text-center space-y-1.5">
+                    <i class="fa-solid fa-location-dot text-brand-green text-lg"></i>
+                    <h3 class="text-sm font-black text-slate-900">الحيانية</h3>
+                    <p class="text-[11px] text-slate-500">مشاوير ومسواق وتوصيل</p>
+                </div>
+                <div class="surface-card p-5 text-center space-y-1.5">
+                    <i class="fa-solid fa-location-dot text-brand-green text-lg"></i>
+                    <h3 class="text-sm font-black text-slate-900">المعقل</h3>
+                    <p class="text-[11px] text-slate-500">تغطية مستمرة للخدمات</p>
+                </div>
+                <div class="surface-card p-5 text-center space-y-1.5">
+                    <i class="fa-solid fa-location-dot text-brand-green text-lg"></i>
+                    <h3 class="text-sm font-black text-slate-900">باب الزبير</h3>
+                    <p class="text-[11px] text-slate-500">تنقل وطلبات متنوعة</p>
+                </div>
+                <div class="surface-card p-5 text-center space-y-1.5">
+                    <i class="fa-solid fa-location-dot text-brand-green text-lg"></i>
+                    <h3 class="text-sm font-black text-slate-900">الجبيلة</h3>
+                    <p class="text-[11px] text-slate-500">وصول سريع وخدمة مريحة</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <!-- حكاية البصرة -->
     <section id="gallery" class="py-20 bg-slate-900 text-white overflow-hidden">
@@ -538,21 +602,21 @@
         </div>
     </section>
 
-    <!-- انضم ككابتن -->
+    <!-- بوابة الانضمام ككابتن -->
     <section id="captain" class="py-16 sm:py-20 bg-slate-900 text-white border-t border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="bg-gradient-to-r from-emerald-900/40 to-slate-800 p-7 sm:p-12 rounded-3xl border border-slate-700/60 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            <div class="bg-gradient-to-r from-emerald-950/70 to-slate-800 p-7 sm:p-12 rounded-3xl border border-slate-700/60 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
                 <div class="lg:col-span-8 space-y-3 text-center lg:text-right">
-                    <span class="bg-emerald-500/20 text-emerald-300 font-bold text-xs px-3 py-1 rounded-full">فرصة عمل في البصرة</span>
-                    <h2 class="text-2xl sm:text-4xl font-black leading-tight">انضم إلى فريق كباتن T Plus</h2>
+                    <span class="bg-emerald-500/20 text-emerald-300 font-bold text-xs px-3 py-1 rounded-full">انضمام الكباتن</span>
+                    <h2 class="text-2xl sm:text-4xl font-black leading-tight">كن ضمن فريق كباتن T Plus في البصرة</h2>
                     <p class="text-slate-300 text-xs sm:text-base leading-relaxed">
-                        عندك سيارة، تكتك، أو دراجة؟ اشتغل بالوقت اللي يناسبك وزيد دخلك مع شبكة T Plus في البصرة.
+                        سواء كنت تمتلك سيارة، تكتك، أو دراجة، يمكنك الانضمام والعمل بأوقات مرنة ضمن شبكة خدمات متنامية في البصرة.
                     </p>
                 </div>
                 <div class="lg:col-span-4 flex justify-center lg:justify-end">
                     <a href="https://wa.me/9647734449499?text=ارغب%20بالانضمام%20ككابتن%20T%20Plus" target="_blank" class="bg-brand-green hover:bg-brand-greenDark text-white font-bold px-7 py-4 rounded-2xl text-xs sm:text-sm shadow-xl flex items-center gap-2.5 transition-all">
                         <i class="fa-solid fa-id-card text-lg"></i>
-                        <span>قدم طلبك ككابتن</span>
+                        <span>تقديم طلب كابتن</span>
                     </a>
                 </div>
             </div>
@@ -564,20 +628,20 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
 
-                <div class="soft-card p-6 sm:p-8 space-y-4">
+                <div class="surface-card p-6 sm:p-8 space-y-4">
                     <div class="w-11 h-11 rounded-xl bg-emerald-100 text-brand-green flex items-center justify-center text-lg">
                         <i class="fa-solid fa-headset"></i>
                     </div>
                     <span class="text-xs font-bold text-slate-400 block">دعم مباشر</span>
-                    <h3 class="text-xl sm:text-2xl font-black text-slate-900">تواصل معنا مباشرة</h3>
-                    <p class="text-slate-500 text-xs sm:text-sm leading-relaxed">فريقنا متواجد لمساعدتك في أي طلب أو استفسار داخل البصرة.</p>
+                    <h3 class="text-xl sm:text-2xl font-black text-slate-900">تواصل معنا في أي وقت</h3>
+                    <p class="text-slate-500 text-xs sm:text-sm leading-relaxed">فريقنا جاهز لمتابعة طلباتك أو استفساراتك وتقديم المساعدة المباشرة.</p>
                     <a href="https://wa.me/9647734449499" target="_blank" class="inline-flex items-center gap-2.5 text-brand-green font-black text-lg hover:underline pt-1">
                         <i class="fa-brands fa-whatsapp text-2xl"></i>
                         <span dir="ltr" class="inline-block">0773 444 9499</span>
                     </a>
                 </div>
 
-                <div class="soft-card p-6 sm:p-8 space-y-4">
+                <div class="surface-card p-6 sm:p-8 space-y-4">
                     <div class="w-11 h-11 rounded-xl bg-emerald-100 text-brand-green flex items-center justify-center text-lg">
                         <i class="fa-solid fa-share-nodes"></i>
                     </div>
@@ -606,7 +670,7 @@
         </div>
     </section>
 
-    <!-- Footer مع الشعار الجديد -->
+    <!-- Footer -->
     <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
             <div class="space-y-3 md:col-span-2">
@@ -619,11 +683,11 @@
             <div>
                 <h4 class="text-white text-xs sm:text-sm font-bold mb-3">روابط سريعة</h4>
                 <ul class="space-y-2 text-xs">
-                    <li><a href="#quick-estimate" class="hover:text-white transition-colors">تقدير المشوار</a></li>
+                    <li><a href="#dispatch-center" class="hover:text-white transition-colors">مركز الطلب</a></li>
                     <li><a href="#services" class="hover:text-white transition-colors">الخدمات</a></li>
                     <li><a href="#buy-for-me" class="hover:text-white transition-colors">اشتري لي</a></li>
+                    <li><a href="#basra-coverage" class="hover:text-white transition-colors">تغطية البصرة</a></li>
                     <li><a href="#captain" class="hover:text-white transition-colors">انضم ككابتن</a></li>
-                    <li><a href="#support" class="hover:text-white transition-colors">الدعم</a></li>
                 </ul>
             </div>
             <div>
